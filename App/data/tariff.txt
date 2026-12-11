@@ -1,0 +1,15 @@
+letterBase=110
+letterPer20g=25
+oversizePercent=50
+registeredFee=240
+acknowledgementFee=130
+parcelBase=450
+parcelPerKg=280
+fragilePercent=20
+insurancePermille=30
+codPermille=20
+expressPercent=250
+storageDays=30
+maxLetterGrams=2000
+maxParcelGrams=20000
+maxDeclaredRubles=2000
